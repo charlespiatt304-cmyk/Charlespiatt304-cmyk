@@ -1,16 +1,36 @@
-## Hi there 👋
+Hi, I’m Charles Piatt 👋
 
-<!--
-**charlespiatt304-cmyk/Charlespiatt304-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m an Electrical and Computer Engineer with a passion for technology, innovation, and solving real-world problems.
+
+I have experience in electrical engineering, solar installations, CCTV systems, computer technology, and technical troubleshooting. I’m also involved in AI training, data evaluation, and online technical projects through platforms such as Outlier, Handshake, and Prolific.
+
+My Areas of Interest
+
+* ⚡ Electrical Engineering
+* 💻 Computer Engineering
+* 🤖 Artificial Intelligence and Machine Learning
+* 🔧 Technical Troubleshooting
+* ☀️ Solar Energy and Renewable Technology
+* 🌐 Software and Technology Development
+
+What I’m Working Towards
+
+* Expanding my knowledge of computer engineering.
+* Exploring artificial intelligence and emerging technologies.
+* Improving my technical and problem-solving skills.
+* Collaborating on innovative technology projects.
+
+My Professional Goals
+
+To combine my engineering knowledge with modern technology to develop practical solutions, contribute to meaningful projects, and continue growing professionally.
+
+Let’s Connect!
+
+I’m always open to learning, sharing ideas, and collaborating on interesting technology projects.
+
+Thanks for visiting my profile! 🚀
+
